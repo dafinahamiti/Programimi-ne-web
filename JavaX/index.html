@@ -1,0 +1,49 @@
+!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A mjafton buxheti?</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>A mjafton buxheti?</h1>
+      <p>Shkruaj numra të plotë në kufijtë e shënuar. Shembull mësimor.</p>
+      <label for="buxheti">Buxheti (0–10000)</label
+      ><input
+        id="buxheti"
+        type="number"
+        min="0"
+        max="10000"
+        step="1"
+        value="50"
+        aria-describedby="message"
+      />
+      <label for="kosto">Kostoja (0–10000)</label
+      ><input
+        id="kosto"
+        type="number"
+        min="0"
+        max="10000"
+        step="1"
+        value="30"
+        aria-describedby="message"
+      />
+      <label for="transporti">Transporti (0–5000)</label
+      ><input
+        id="transporti"
+        type="number"
+        min="0"
+        max="5000"
+        step="1"
+        value="30"
+        aria-describedby="message"
+      />
+      <button type="button" id="calculate">Llogarit</button>
+      <p id="message" class="error" role="status"></p>
+      <output id="result" aria-live="polite"></output>
+    </main>
+  </body>
+</html
